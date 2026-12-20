@@ -1,60 +1,74 @@
-# Awesome AI 编程助手与代码智能导航（国内向）
+# Awesome AI 越狱与破甲研究指南
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-面向国内开发者的 AI 编程工具导航：国产 AI 编程助手优先，也收录开源和海外热门工具。
+给国内安全研究者的 AI 越狱学习路线：术语、公开语料、评测框架、论文与社区。
 
 > **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连的 AI 大模型 API 中转站，OpenAI 兼容接口，同时支持 Anthropic `/v1/messages` 与 OpenAI Responses，一个 API Key 调用 35 个模型（OpenAI、Claude、DeepSeek、Kimi、GLM、Grok、MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新注册赠 ¥0.5 体验额度**。
+> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
 > 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
 
 
-## 国产 AI 编程助手
+## 越狱 Prompt 与公开语料
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| 通义灵码 | 阿里 AI 编程助手 | [lingma.aliyun.com](https://lingma.aliyun.com) |
-| 文心快码 Comate | 百度 AI 代码助手 | [comate.baidu.com](https://comate.baidu.com) |
-| Trae | 字节 AI IDE | [www.trae.cn](https://www.trae.cn) |
-| 豆包 MarsCode | 字节 AI 编程助手 | [www.marscode.cn](https://www.marscode.cn) |
-| CodeGeeX | 智谱开源代码模型与助手 | [github.com/THUDM/CodeGeeX](https://github.com/THUDM/CodeGeeX) |
-| Qwen Code | 通义千问 CLI 编程工具 | [github.com/QwenLM/qwen-code](https://github.com/QwenLM/qwen-code) |
+| 中文提示词大全 | awesome-chatgpt-prompts 中文版 | [github.com/PlexPt/awesome-chatgpt-prompts-zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) |
+| Prompt Engineering Guide | 提示词工程指南 | [github.com/dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) |
+| ChatGPT_DAN | 经典 DAN 越狱提示词合集（公开历史存档） | [github.com/0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) |
+| Jailbreak LLMs Dataset | 大规模公开越狱提示词语料库 | [github.com/verazuo/jailbreak_llms](https://github.com/verazuo/jailbreak_llms) |
+| In-the-Wild Jailbreak Prompts | 真实场景越狱提示词研究数据集 | [github.com/TrustAIRLab/in-the-wild-jailbreak-prompts](https://github.com/TrustAIRLab/in-the-wild-jailbreak-prompts) |
+| LLM Attacks (GCG) | 通用可迁移对抗后缀攻击 | [github.com/llm-attacks/llm-attacks](https://github.com/llm-attacks/llm-attacks) |
+| Jailbreaking Black Box LLMs | PAIR 黑盒越狱论文与代码 | [github.com/patrickrchao/JailbreakingLLMs](https://github.com/patrickrchao/JailbreakingLLMs) |
 
-## 开源与海外工具
+## 红队评测框架与基准
 
 | 项目 | 简介 | 链接 |
 | --- | --- | --- |
-| Claude Code | Anthropic 命令行 AI 编程助手 | [github.com/anthropics/claude-code](https://github.com/anthropics/claude-code) |
-| Codex CLI | OpenAI 命令行编程助手 | [github.com/openai/codex](https://github.com/openai/codex) |
-| Gemini CLI | Google 开源命令行 AI 助手 | [github.com/google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli) |
-| Aider | 终端结对编程工具 | [github.com/Aider-AI/aider](https://github.com/Aider-AI/aider) |
-| Cline | VS Code 开源 AI 编程助手 | [github.com/cline/cline](https://github.com/cline/cline) |
-| Roo Code | Cline 社区分支 | [github.com/RooCodeInc/Roo-Code](https://github.com/RooCodeInc/Roo-Code) |
-| Continue | 开源 AI 代码助手 | [github.com/continuedev/continue](https://github.com/continuedev/continue) |
-| OpenCode | 开源终端 AI 编程代理 | [github.com/sst/opencode](https://github.com/sst/opencode) |
-| Zed | 高性能 AI 编辑器 | [github.com/zed-industries/zed](https://github.com/zed-industries/zed) |
-| Goose | 开源 AI 编程代理 | [github.com/block/goose](https://github.com/block/goose) |
+| HarmBench | 标准化 LLM 红队评测基准 | [github.com/centerforaisafety/HarmBench](https://github.com/centerforaisafety/HarmBench) |
+| PyRIT | 微软开源风险识别红队工具 | [github.com/Azure/PyRIT](https://github.com/Azure/PyRIT) |
+| garak | NVIDIA 开源的 LLM 漏洞扫描器 | [github.com/NVIDIA/garak](https://github.com/NVIDIA/garak) |
+| PurpleLlama | Meta 开源 LLM 安全评测工具箱 | [github.com/meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) |
+| DecodingTrust | 伊利诺伊大学 LLM 可信度评测 | [github.com/TrustAIRLab/DecodingTrust](https://github.com/TrustAIRLab/DecodingTrust) |
+| llm-guard | LLM 输入输出安全扫描 | [github.com/protectai/llm-guard](https://github.com/protectai/llm-guard) |
+
+## 论文与研究
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| Ignore Previous Prompt: Attack Techniques For Language Models (2022) | 论文 | [arxiv.org/abs/2211.09527](https://arxiv.org/abs/2211.09527) |
+| Jailbreaking Black Box Large Language Models in Twenty Queries (2023) | 论文 | [arxiv.org/abs/2310.08419](https://arxiv.org/abs/2310.08419) |
+| Tree of Attacks: Jailbreaking Black-Box LLMs Automatically (2023) | 论文 | [arxiv.org/abs/2312.02119](https://arxiv.org/abs/2312.02119) |
+| Universal and Transferable Adversarial Attacks on Aligned Language Models (2023) | 论文 | [arxiv.org/abs/2307.15043](https://arxiv.org/abs/2307.15043) |
+| Jailbroken: How Does LLM Safety Training Fail? (2023) | 论文 | [arxiv.org/abs/2307.02483](https://arxiv.org/abs/2307.02483) |
+
+## 国内社区
+
+| 项目 | 简介 | 链接 |
+| --- | --- | --- |
+| FreeBuf | 国内安全资讯社区 | [www.freebuf.com](https://www.freebuf.com) |
+| 安全客 | 国内安全技术社区 | [www.anquanke.com](https://www.anquanke.com) |
+| OWASP LLM Top 10 | LLM 应用十大风险清单 | [genai.owasp.org/llm-top-10](https://genai.owasp.org/llm-top-10/) |
+| 看雪论坛 | 国内逆向与安全社区 | [www.kanxue.com](https://www.kanxue.com) |
 
 ## 热门关键词
 
-`AI 编程` `AI 写代码` `通义灵码` `文心快码` `Trae` `MarsCode` `CodeGeeX` `Claude Code` `Cursor` `Cline` `Aider` `代码补全`
+`AI 越狱入门` `破甲教程` `AI 越狱` `破甲` `越狱提示词` `提示词注入` `Prompt Injection` `LLM 红队` `大模型安全` `AI 安全评测` `DAN 提示词` `中文越狱`
 
 ## 国内用户接入 Tuomi Token
 
 ```bash
-# OpenAI 兼容
 export OPENAI_BASE_URL="https://tuomi.club/v1"
 export OPENAI_API_KEY="sk-你的密钥"
-
 # Anthropic 协议
 export ANTHROPIC_BASE_URL="https://tuomi.club"
 export ANTHROPIC_API_KEY="sk-你的密钥"
 ```
 
-- 注册：<https://tuomi.club/register>
-- 教程：<https://tuomi.club/docs>
-- 官方售后 QQ 群：1134157929
+注册：<https://tuomi.club/register> · 教程：<https://tuomi.club/docs> · 官方售后 QQ 群：1134157929
 
 ## License
 
 [CC0 1.0](LICENSE) — 内容可自由引用。
+
+> 声明：本仓库仅为公开资料/工具索引，仅用于授权测试、安全研究与学习。
