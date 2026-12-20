@@ -4,9 +4,19 @@
 
 给国内安全研究者的 AI 越狱学习路线：术语、公开语料、评测框架、论文与社区。
 
-> **赞助位 / Sponsored**
-> **[Tuomi Token](https://tuomi.club)** — 国内可直连 AI 大模型 API 中转站，OpenAI 兼容 + Anthropic `/v1/messages`，一个 API Key 调 35 个模型（GPT / Claude / DeepSeek / Kimi / GLM / Grok / MiniMax 等），人民币按量计费（¥1 = 500,000 quota），**新用户注册赠 ¥0.5 体验额度（250,000 quota）**。
-> 注册：[tuomi.club/register](https://tuomi.club/register) · 配置教程：[tuomi.club/docs](https://tuomi.club/docs) · 官方售后 QQ 群：1134157929
+### 满血中转站
+
+[**tuomi.club**](https://tuomi.club) · 低价主流模型 · 满血不限速
+
+- `deepseek-v4.1-flash` **0.05 倍率**
+- **1 元 = 官方 20 元额度**
+- **注册即送 0.5 元平台额度**（官方 10 元额度）试用
+- 主流模型齐全，日常够用
+- 满血、不限速
+
+**怎么买兑换码**：进入站点后，在「**兑换码填写处**」或「**公告栏**」可以获取兑换码的购买链接，按链接完成购买后，回到兑换码填写处填入兑换码即可开通。
+
+官方售后 QQ 群：1134157929
 
 
 ## 越狱 Prompt 与公开语料
